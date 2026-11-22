@@ -24,7 +24,7 @@ export default function HomePage() {
   return (
     <div className="page">
       <Seo
-        description="Lovejoy reviews on The Divvy — a weekly walk-through of every episode of the BBC's finest dodgy-antiques-dealer drama, starring Ian McShane. Antiques, Eric, Tinker, Lady Jane, and the occasional murder."
+        description="Lovejoy reviews on The Divvy — a roughly weekly walk-through of every episode of the BBC's finest dodgy-antiques-dealer drama, starring Ian McShane. Antiques, Eric, Tinker, Lady Jane, and the occasional murder."
         image={latest?.frontmatter.image}
       />
       <SiteJsonLd />
@@ -36,8 +36,8 @@ export default function HomePage() {
           Lovejoy reviews — every episode, one at a time
         </h1>
         <p className="page-intro__blurb">
-          A weekly walk through all six series of the BBC antiques drama, from
-          1986 to 1994. Scores, guest stars, the songs, and an unreasonable
+          A weekly-ish walk through all six series of the BBC antiques drama, from
+          1986 to 1994. Weeks are subject to availability. Scores, guest stars, the songs, and an unreasonable
           amount of attention paid to Miriam the Morris Minor.
         </p>
       </div>

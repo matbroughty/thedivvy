@@ -9,7 +9,7 @@ export default function Layout({ children }: { children: ReactNode }) {
       <main className="site-main">{children}</main>
       <footer className="site-footer">
         <p>
-          The Divvy &middot; weekly Lovejoy reviews &middot; no antiques were
+          The Divvy &middot; roughly weekly Lovejoy reviews &middot; no antiques were
           harmed in the making of this site
         </p>
         <p className="site-footer__by">

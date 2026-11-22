@@ -55,8 +55,8 @@ export default function Header() {
         </nav>
       </div>
       <p className="site-header__tagline">
-        The Divvy is a weekly review of every episode of Lovejoy — the BBC's
-        finest fourth wall breaking antiques-dealer
+        The Divvy is a roughly weekly review of every episode of Lovejoy — the
+        BBC's finest fourth wall breaking antiques-dealer
       </p>
     </header>
   );
