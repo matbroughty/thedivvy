@@ -42,7 +42,7 @@ export default function SeriesRankingJsonLd({
   };
 
   return (
-    <Helmet>
+    <Helmet defer={false}>
       <script type="application/ld+json">{JSON.stringify(itemList)}</script>
     </Helmet>
   );

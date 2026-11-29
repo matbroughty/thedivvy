@@ -75,7 +75,7 @@ export default function EpisodeJsonLd({
   };
 
   return (
-    <Helmet>
+    <Helmet defer={false}>
       <script type="application/ld+json">{JSON.stringify(review)}</script>
       <script type="application/ld+json">{JSON.stringify(breadcrumbs)}</script>
     </Helmet>
