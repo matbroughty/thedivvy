@@ -17,12 +17,12 @@ const linkSections: LinkSection[] = [
     links: [
       {
         title: "IMDb – Lovejoy",
-        url: "https://www.imdb.com/title/tt0090476/",
+        url: "https://www.imdb.com/title/tt0090477/",
         description: "Episode guide and cast information",
       },
       {
         title: "Wikipedia – Lovejoy",
-        url: "https://en.wikipedia.org/wiki/Lovejoy",
+        url: "https://en.wikipedia.org/wiki/Lovejoy_(TV_series)",
         description: "Series overview and background",
       },
       {
@@ -124,7 +124,7 @@ const linkSections: LinkSection[] = [
       },
       {
         title: "Chris Jury",
-        url: "https://www.imdb.com/name/nm0432939/",
+        url: "https://www.imdb.com/name/nm0433035/",
         description: "Eric Catchpole",
       },
       {
@@ -135,7 +135,7 @@ const linkSections: LinkSection[] = [
       },
       {
         title: "Phyllis Logan",
-        url: "https://www.imdb.com/name/nm0517643/",
+        url: "https://www.imdb.com/name/nm0517642/",
         description: "Lady Jane Felsham",
       },
     ],
