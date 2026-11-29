@@ -16,6 +16,10 @@ image2: "/images/episodes/series-2-episode-12-the-black-virgin-of-vladimir2.jpg"
 imageAlt2: "Cassandra and Lovejoy watch Eric and Tinker move furniture into a van outside the cottage"
 image3: "/images/episodes/series-2-episode-12-the-black-virgin-of-vladimir3.jpg"
 imageAlt3: "Harry Catapodis holding up the icon in the back of a car"
+soundtrack:
+  title: I'm Not in Love
+  artist: Ian McShane
+  substitute: true
 gang:
   lovejoy: true
   eric: true
@@ -120,7 +124,7 @@ So that’s Series Two done. I’m looking forward to Series Three, even if I do
 - Written by Terry Hodgkinson and directed by Francis Megahy. IMDbPro distinguishes Hodgkinson’s episode credit from Jonathan Gash’s underlying books credit. The episode guide corroborates writer and director.
 - The opening repeats Part 1’s frozen-peas exchange. The new material starts with Lovejoy’s $3 million proposal. Part 1’s review already gives the Ahab line its Good Quote and says Part 2 isn’t quite as good. Mat picks up the Spurs–Ipswich thread in the cold open.
 - Mordechai Frobel returns in this cut. Oliver Cotton played Frobel in [*The Axeman Cometh*](<../Series01/S01E02 - The Axeman Cometh.md>), and James Booth plays him here. Frobel explains the uniform himself in Series One. Lovejoy repeats the explanation to Cass here. The S01E02 site review already points at this review’s slug. [PBS captions for The Axeman Cometh](https://www.pbs.org/video/the-axeman-cometh-9k9shb/)
-- Mat confirmed 3/5 and James Booth for Guest Focus. Mat picked Popov’s photocopy line for Divvy Moment and Good Quote, and the velvet bags for Favourite Moment. Soundtrack remains open. Three hero images have paths and alt text in the draft. Five Instagram stills are staged.
+- Mat confirmed 3/5 and James Booth for Guest Focus. Mat picked Popov’s photocopy line for Divvy Moment and Good Quote, and the velvet bags for Favourite Moment. Ian McShane’s “I’m Not in Love” is the stand-in soundtrack. Three hero images have paths and alt text in the draft. Five Instagram stills are staged.
 
 ## Rewatch prompts
 
