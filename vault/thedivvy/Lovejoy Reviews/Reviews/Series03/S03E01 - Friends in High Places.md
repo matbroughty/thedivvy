@@ -58,6 +58,10 @@ A strong 4. I was harsh on it. Anyway, the plot doesn’t matter. It barrels alo
 - [TheTVDB](https://thetvdb.com/series/lovejoy/episodes/58883)
 - [PBS episode and captions](https://www.pbs.org/video/friends-in-high-places-bzxum0/)
 
+## Soundtrack
+
+Elmer Bernstein’s [“Main Title and Calvera”](https://music.apple.com/us/song/1673533825) is the stand-in. The episode’s score sounds to Mat as though it’s blending the Lovejoy theme with *The Magnificent Seven*.
+
 # Social
 
 Five-slide carousel rendered locally.
