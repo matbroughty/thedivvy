@@ -3,6 +3,7 @@ title: Out to Lunch
 series: 3
 episode: 2
 score: 4.5
+divvyMoment: "Yours is the relationship. Mine is the business."
 ---
 # Out to Lunch
 
@@ -62,7 +63,6 @@ Eric gets a Harley to replace the Yamaha and rides round the cottage garden with
 
 # Post Episode Thoughts
 
-- Divvy Moment to confirm before the site draft.
 - All three hero stills are staged in `public/images/episodes/`. Instagram stills are staged in `public/images/insta/se3ep02/`.
 
 ### Hero gallery
