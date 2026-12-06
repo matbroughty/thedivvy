@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>The Divvy Instagram carousel</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  main {
+    width: 1080px;
+    height: 1350px;
+    overflow: hidden;
+    padding: 138px 100px 68px;
+    text-align: center;
+    color: var(--ink);
+    background: var(--paper);
+    font: 36px/1.24 Georgia, serif;
+  }
+  h1 {
+    display: grid;
+    align-content: center;
+    min-height: 80px;
+    margin: 0;
+    color: var(--accent);
+    font: normal 54px/1.04 Georgia, serif;
+    text-transform: uppercase;
+    text-wrap: balance;
+  }
+  .subtitle, footer, .note, .plot .copy { font-family: Arial, sans-serif; }
+  .subtitle { font-size: 16px; margin-top: 5px; }
+  hr { width: 200px; border: 0; border-top: 2px solid var(--rule); margin: 39px auto 41px; }
+  img { display: block; width: 790px; height: 542px; margin: auto; object-fit: cover; }
+  .copy { margin: 20px auto 0; max-width: 815px; }
+  .copy p { margin: 0 0 0.7em; white-space: pre-line; }
+  .plot .copy { font-size: 27px; }
+  .stars { display: flex; justify-content: center; gap: 5px; margin: 11px auto; }
+  .star { position: relative; color: var(--rule); font: 49px/1 Arial, sans-serif; }
+  .star span { position: absolute; inset: 0; overflow: hidden; color: var(--gold); }
+  .note { font-size: 21px; }
+  footer { font-size: 14px; color: var(--accent); }
+  .cover hr { display: none; }
+  .cover img { margin-top: 43px; height: 605px; }
+  .cover footer { margin-top: 110px; }
+  .quote .copy { font-size: 29px; }
+  .no-image .copy { margin-top: 240px; }
+  .reel main { height: 1920px; padding-top: 300px; font-size: 44px; }
+  .reel h1 { font-size: 64px; }
+  .reel .subtitle, .reel footer { font-size: 24px; }
+  .reel img { width: 850px; height: 620px; }
+  .reel .copy { margin-top: 34px; }
+  .reel .plot .copy, .reel .quote .copy { font-size: 40px; }
+  .reel .stars { margin: 20px auto; }
+  .reel .star { font-size: 62px; }
+</style>
+<main>
+  <h1></h1>
+  <div class="subtitle" hidden></div>
+  <hr>
+  <img alt="" hidden>
+  <div class="copy"></div>
+  <div class="stars"></div>
+  <div class="note"></div>
+  <footer>THE DIVVY</footer>
+</main>
+<style>[hidden] { display: none; }</style>
