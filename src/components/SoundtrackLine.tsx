@@ -38,7 +38,9 @@ export default function SoundtrackLine({
       <span className="soundtrack__label">
         <span aria-hidden>🎵</span>{" "}
         <strong>
-          {substitute ? "No song in this episode" : "Heard in the episode"}
+          {substitute
+            ? substituteNote ? "Playlist pick" : "No song in this episode"
+            : "Heard in the episode"}
         </strong>
       </span>
       <span className="soundtrack__track">
