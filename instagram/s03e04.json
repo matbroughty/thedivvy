@@ -1,0 +1,31 @@
+{
+  "review": "src/content/reviews/series-03/04-angel-trousers.mdx",
+  "cover": {
+    "image": "/images/insta/se3ep04/lovejoy-baseball.jpg"
+  },
+  "plot": {
+    "image": "/images/insta/se3ep04/drunken-sailors-inclduing-wealdstone.jpg",
+    "text": [
+      "A burial at sea. Three sailors on the Chianti.",
+      "Lovejoy tries to sell the captain’s medals. Then a man turns up looking for Mussolini’s nose."
+    ]
+  },
+  "observation": {
+    "image": "/images/insta/se3ep04/detectorists.jpg",
+    "text": [
+      "Gerard Horan plays Toni here and Terry in Detectorists.",
+      "If they reboot Lovejoy, I want him to play Tinker."
+    ]
+  },
+  "verdict": {
+    "image": "/images/insta/se3ep04/jeremy-fiona-lovejoy-suffolk.jpg",
+    "text": [
+      "A point off for Jeremy and Fast Fiona.",
+      "Still a very generous Mussolini-nose-sized four."
+    ]
+  },
+  "quote": {
+    "image": "/images/insta/se3ep04/mackie-burial-at-sea.png",
+    "text": ["“who really ought to be certified… as national living treasures.”"]
+  }
+}
