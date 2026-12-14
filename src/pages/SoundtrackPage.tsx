@@ -44,24 +44,24 @@ export default function SoundtrackPage() {
   return (
     <article className="article">
       <Seo
-        title="The Divvy soundtrack — songs heard in every Lovejoy episode"
-        description="A song from every episode of Lovejoy, curated as a Spotify playlist and cross-referenced back to each episode review on The Divvy."
+        title="The Divvy soundtrack — one song per Lovejoy episode"
+        description="Songs heard in Lovejoy and stand-in picks, one per episode reviewed on The Divvy."
       />
       <header className="article__head">
-        <div className="article__eyebrow">Heard in the episode</div>
         <h1 className="article__title">The Divvy soundtrack</h1>
         <p className="article__summary">
-          One song from every episode of <em>Lovejoy</em> we've reviewed so far.
+          One song for every episode of <em>Lovejoy</em> we've reviewed so far.
           Each entry links back to the review it came from. If a Spotify link
           is set, the track name is clickable.
         </p>
         <p className="article__note">
-          A house rule: not every episode has a song in it. When an episode
-          passes without one, we borrow a track from Ian McShane's own album{" "}
-          <em>From Both Sides Now</em> instead — so the playlist stays a
-          complete set, one song per episode, and the man himself fills the
-          gaps. Very occasionally an episode makes a better joke available and
-          we break our own rule. Those are marked too.
+          Our house rule started with Ian McShane filling the gaps. If an
+          episode came up short on music, we borrowed a track from his album{" "}
+          <em>From Both Sides Now</em>, with the odd exception for a good joke.
+          Then came <em>Angel Trousers</em>, which was so ridiculous that we
+          widened the rule. From Series Three, a stand-in can be any song that
+          takes Mat’s fancy. The playlist still gets one song per episode, and
+          stand-ins are marked.
         </p>
       </header>
 
