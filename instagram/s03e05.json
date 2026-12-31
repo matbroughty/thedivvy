@@ -1,0 +1,33 @@
+{
+  "review": "src/content/reviews/series-03/05-benin-bronze.mdx",
+  "cover": {
+    "image": "/images/insta/se3ep05/castor-and-bronze.jpg"
+  },
+  "plot": {
+    "image": "/images/insta/se3ep05/dodgy-cop-and-jan.jpg",
+    "text": [
+      "A wealthy Australian wants a bronze he can’t export. A judge’s wife wants rid of two blackmailers.",
+      "Jane’s volunteered Lovejoy."
+    ]
+  },
+  "observation": {
+    "image": "/images/insta/se3ep05/eric-as-spy.jpg",
+    "text": [
+      "Field Agent E. Catchpole’s expenses.",
+      "An ice cream, a quarter of jelly beans, a fizzy pop and a comic."
+    ]
+  },
+  "verdict": {
+    "image": "/images/episodes/series-3-episode-5-benin-bronze3.jpg",
+    "text": [
+      "Peak Lovejoy. Half a point off for Sydney when I wanted Suffolk.",
+      "Says the bloke in Austria."
+    ]
+  },
+  "quote": {
+    "image": "/images/episodes/series-3-episode-5-benin-bronze.jpg",
+    "text": [
+      "“Part of my brief is to make sure he does not get done over. Or, if he does get done over, it’s me that does it.”"
+    ]
+  }
+}
